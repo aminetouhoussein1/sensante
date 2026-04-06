@@ -1,0 +1,6 @@
+patient_id,age,sexe,region,temperature,diagnostic
+1,25,F,Dakar,38.5,Paludisme
+2,42,M,Thies,37.2,Grippe
+3,18,F,Saint-Louis,39.0,Typhoide
+4,55,M,Dakar,36.8,Normal
+5,30,F,Ziguinchor,38.2,Paludisme
